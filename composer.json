@@ -3,7 +3,12 @@
     "description": "Standalone TON (The Open Network) SDK for PHP — TLB Cell/BOC primitives, Ed25519 + TON-flavoured mnemonic, Wallet v4r2 + address parser, and a typed toncenter v2 client. Umbrella package pulling the full pure-PHP TON stack.",
     "type": "library",
     "license": "MIT",
-    "keywords": ["ton", "the-open-network", "sdk", "wallet", "toncenter", "boc", "cell", "blockchain"],
+    "keywords": ["ton", "the-open-network", "sdk", "wallet", "toncenter", "boc", "cell", "blockchain", "php", "ed25519", "tlb", "mnemonic"],
+    "homepage": "https://github.com/AndreyMashukov/ton-php",
+    "support": {
+        "issues": "https://github.com/AndreyMashukov/ton-php/issues",
+        "source": "https://github.com/AndreyMashukov/ton-php"
+    },
     "authors": [
         {
             "name": "Andrei Mashukov",
