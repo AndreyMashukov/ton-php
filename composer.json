@@ -1,0 +1,46 @@
+{
+    "name": "amashukov/ton-php",
+    "description": "Standalone TON (The Open Network) SDK for PHP — TLB Cell/BOC primitives, Ed25519 + TON-flavoured mnemonic, Wallet v4r2 + address parser, and a typed toncenter v2 client. Umbrella package pulling the full pure-PHP TON stack.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["ton", "the-open-network", "sdk", "wallet", "toncenter", "boc", "cell", "blockchain"],
+    "authors": [
+        {
+            "name": "Andrei Mashukov",
+            "email": "a.mashukoff@gmail.com",
+            "homepage": "https://github.com/AndreyMashukov"
+        }
+    ],
+    "require": {
+        "php": ">=8.3",
+        "ext-bcmath": "*",
+        "ext-gmp": "*",
+        "ext-sodium": "*",
+        "amashukov/ton-cell-php": "^0.1.0",
+        "amashukov/ton-crypto-php": "^0.1.0",
+        "amashukov/ton-wallet-php": "^0.1.0",
+        "amashukov/toncenter-client-php": "^0.1.0"
+    },
+    "require-dev": {
+        "amashukov/rector-php-rules": "^0.1.0",
+        "friendsofphp/php-cs-fixer": "^3.50",
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^11.0",
+        "rector/rector": "^2.0"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Amashukov\\Ton\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit",
+        "stan": "phpstan analyse --memory-limit=512M",
+        "cs": "php-cs-fixer fix --dry-run --diff",
+        "cs-fix": "php-cs-fixer fix",
+        "rector": "rector process --dry-run"
+    }
+}
