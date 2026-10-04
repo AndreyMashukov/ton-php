@@ -24,7 +24,7 @@
         "amashukov/ton-cell-php": "^0.1.0",
         "amashukov/ton-crypto-php": "^0.1.0",
         "amashukov/ton-wallet-php": "^0.1.0",
-        "amashukov/toncenter-client-php": "^0.1.0"
+        "amashukov/toncenter-client-php": "^0.1.0 || ^0.2.0"
     },
     "require-dev": {
         "amashukov/rector-php-rules": "^0.4",
